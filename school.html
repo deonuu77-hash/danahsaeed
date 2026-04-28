@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My School Website</title>
+    <link rel="stylesheet" href="school.css">
+</head>
+<body>
+
+<header>
+    <h1>My School</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#announcements">Announcements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to Our School</h2>
+    <p>Empowering students for the future</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We provide quality education and build strong character.</p>
+</section>
+
+<section id="announcements">
+    <h2>Latest Announcements</h2>
+    <ul id="announcementList"></ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+    <p id="formResponse"></p>
+</section>
+
+<footer>
+    <p>© 2026 My School</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
